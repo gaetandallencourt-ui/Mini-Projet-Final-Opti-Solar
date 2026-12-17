@@ -90,12 +90,6 @@ motorisation, de structure et de communication seront adaptés aux ressources du
 
 Comment concevoir un dispositif photovoltaïque orientable, autonome et communicant, capable de transmettre et d'historiser ses données afin de superviser un parc de plusieurs poteaux et d'anticiper les opérations de maintenance ?
 
-> *[Schéma d'architecture du système]*
-> - Suivi de la course du soleil : Moteur Élévation (axe vertical), Moteur Azimut (rotation), Position GPS du poteau (lat, lon, altitude)
-> - ESP32 Élévation (pilotage moteur) & ESP32 Azimut (pilotage moteur) → Raspberry Pi (Collecte & Transmission)
-> - LoRaWAN → TTN (The Things Network - Serveur LoRaWAN) → MQTT (Appli / Broker) → Poste Portable (DashBoard Multi-Poteaux : Suivi Photovoltaïque - Poteau #1, En ligne, Position GPS, Orientation, Production 275 W, État Système OK, Dernière mesure 17:12:35, Batterie 87 %)
-> - Gestion de plusieurs poteaux (Suivi temps réel, Vue d'ensemble, Comparatif des performances) → Stockage des données (Historique, Logs, Alertes) → Maintenance Préventive & IA (Analyse des données, Détection d'anomalies, Prévision des maintenances, Alertes automatiques) → Maintenance ciblée / Alertes (email / SMS)
-
 ### 1.4 Synthèse
 
 Opti-Solar a pour finalité la réalisation d'un système photovoltaïque orientable et connecté, capable de suivre la course du soleil, de mesurer ses paramètres de fonctionnement et de transmettre ses informations par LoRaWAN vers une infrastructure de supervision. Une application centralisée permettra de gérer plusieurs poteaux, de visualiser leur position GPS, leur orientation, leur état énergétique et leurs défauts. L'historisation des données constituera la base d'une démarche de diagnostic et de maintenance préventive assistée par des traitements d'analyse et, lorsque les données le permettront, par l'intelligence artificielle.
