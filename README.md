@@ -40,7 +40,7 @@ Opti-Solar
 - Adresse de l'entreprise :
 - Contact dans l'entreprise :
 
-*Page 1/11 — Session 2027*
+*Page 1/10 — Session 2027*
 
 ---
 
@@ -48,11 +48,10 @@ Opti-Solar
 
 | Candidat | Spécialité candidat | Nom / Prénom |
 | :--- | :--- | :--- |
-| Candidat n°1 | ☑ Option A (IR) ☐ Option B (ER) | |
-| Candidat n°2 | ☑ Option A (IR) ☐ Option B (ER) | |
-| Candidat n°3 | ☑ Option A (IR) ☐ Option B (ER) | |
-| Candidat n°4 | ☑ Option A (IR) ☐ Option B (ER) | |
-| | ☐ Option A (IR) ☐ Option B (ER) | |
+| Candidat n°1 | ☑ Option A (IR) ☐ Option B (ER) | Dallencourt Gaëtan |
+| Candidat n°2 | ☑ Option A (IR) ☐ Option B (ER) | Andres-Santana Mael |
+| Candidat n°3 | ☑ Option A (IR) ☐ Option B (ER) | Teeten Aymeric |
+| Candidat n°4 | ☑ Option A (IR) ☐ Option B (ER) | Lavigne Tom |
 
 ## Constitution du dossier :
 
@@ -81,7 +80,7 @@ Le demandeur souhaite disposer d'une interface centralisée présentant une vue 
 
 Le projet sera réalisé sous la forme d'un prototype fonctionnel. Les choix de puissance, de
 
-*Page 2/11 — Session 2027*
+*Page 2/10 — Session 2027*
 
 ---
 
@@ -107,7 +106,7 @@ Opti-Solar a pour finalité la réalisation d'un système photovoltaïque orient
 
 Concevoir, réaliser, programmer et tester un système photovoltaïque intelligent associant suivi solaire sur deux axes, gestion de l'énergie, communication LoRaWAN, supervision MQTT et exploitation des données pour le suivi technique et la maintenance prédictive.
 
-*Page 3/11 — Session 2027*
+*Page 3/10 — Session 2027*
 
 ---
 
@@ -126,32 +125,10 @@ Concevoir, réaliser, programmer et tester un système photovoltaïque intellige
 | F9 | Historisation & Traçabilité | Enregistrer les mesures, événements, défauts et interventions dans une base de données. |
 | F10 | Maintenance Prédictive (IA) | Exploiter l'historique pour détecter des anomalies et expérimenter des indicateurs de maintenance préventive assistée par IA. |
 
-*Page 4/11 — Session 2027*
+*Page 4/10 — Session 2027*
 
 ---
 
-### Diagramme des cas d'utilisation :
-
-> *[Diagramme UML des cas d'utilisation — Système : Opti-Solar]*
-> - Acteurs : Technicien, Panneau Solaire, Motorisation, Passerelle LoRa
-> - Cas d'utilisation :
->   - `Gerer l'optimisation de production` (lié à Technicien)
->   - `Mesurer` (liée à Panneau Solaire, `«extend»` depuis `Gerer l'optimisation de production`)
->   - `Gerer la motorisation` (liée à Motorisation, `«extend»` depuis `Gerer l'optimisation de production`)
->   - `Gestionnaire de communication` (liée à Passerelle LoRa, `«extend»` depuis `Gerer l'optimisation de production`)
-
-### Diagramme de déploiement :
-
-> *[Diagramme UML de déploiement]*
-> - `«device» Systeme de Tracking` contenant le composant `Gestionnaire Solaire`
->   - `«use»` → `«device» Batterie`
->   - `«use»` → `«device» Passerelle LoRa`
->   - `«use»` → `«device» Moteur`
->   - `«use»` → `«device» Panneau solaire`
-
-*Page 5/11 — Session 2027*
-
----
 
 ## 3. Description de l'architecture envisagée.
 
@@ -186,7 +163,7 @@ TTN reçoit les messages des équipements LoRaWAN. L'intégration MQTT permet en
 - Comparaison : comparaison des performances et de la disponibilité entre plusieurs installations.
 - Maintenance : journal des défauts, interventions réalisées, alertes en attente et indicateurs de dérive.
 
-*Page 6/11 — Session 2027*
+*Page 5/10 — Session 2027*
 
 ---
 
@@ -227,7 +204,7 @@ Dans un second temps, un traitement d'analyse ou un modèle d'IA pourra exploite
 - Le choix de la batterie (par exemple LiFePO4 ou plomb) détermine le régulateur, les seuils de protection et les modalités de charge.
 - Le régulateur solaire doit être compatible avec la tension, le courant et la technologie de batterie retenus.
 
-*Page 7/11 — Session 2027*
+*Page 6/10 — Session 2027*
 
 ---
 
@@ -271,7 +248,7 @@ Dans un second temps, un traitement d'analyse ou un modèle d'IA pourra exploite
 | Dashboard | Supervision | Par exemple Node-RED et Grafana ou application web équivalente. |
 | Analyse / IA | Détection et prévision | Règles de seuil dans un premier temps ; expérimentation IA si données suffisantes. |
 
-*Page 8/11 — Session 2027*
+*Page 7/10 — Session 2027*
 
 ---
 
@@ -306,7 +283,7 @@ Chaque message doit comporter au minimum un identifiant de poteau et les mesures
 
 Les données détaillées peuvent être réparties sur plusieurs messages si nécessaire. Les informations peu variables (identité, coordonnées GPS) ne doivent pas nécessairement être retransmises à chaque mesure. Le décodeur TTN devra convertir les payloads en données exploitables par l'application.
 
-*Page 9/11 — Session 2027*
+*Page 8/10 — Session 2027*
 
 ---
 
@@ -350,7 +327,7 @@ Les points suivants devront être arrêtés au lancement : stratégie de suivi s
 
 La maintenance prédictive ne pourra être évaluée sérieusement qu'avec des données suffisantes. À défaut d'un historique réel, les étudiants pourront réaliser une démonstration de détection d'anomalies à partir de scénarios simulés, en précisant clairement cette limite.
 
-*Page 10/11 — Session 2027*
+*Page 9/10 — Session 2027*
 
 ---
 
@@ -388,4 +365,4 @@ La maintenance prédictive ne pourra être évaluée sérieusement qu'avec des d
 
 **Le président de la commission**
 
-*Page 11/11 — Session 2027*
+*Page 10/10 — Session 2027*
