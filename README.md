@@ -40,9 +40,7 @@ Opti-Solar
 - Adresse de l'entreprise :
 - Contact dans l'entreprise :
 
-*Page 1/10 — Session 2027*
 
----
 
 ## Table d'affectation des candidats sur le projet :
 
@@ -80,9 +78,7 @@ Le demandeur souhaite disposer d'une interface centralisée présentant une vue 
 
 Le projet sera réalisé sous la forme d'un prototype fonctionnel. Les choix de puissance, de
 
-*Page 2/10 — Session 2027*
 
----
 
 motorisation, de structure et de communication seront adaptés aux ressources du laboratoire. Les performances énergétiques et mécaniques devront être mesurées et documentées.
 
@@ -100,9 +96,7 @@ Opti-Solar a pour finalité la réalisation d'un système photovoltaïque orient
 
 Concevoir, réaliser, programmer et tester un système photovoltaïque intelligent associant suivi solaire sur deux axes, gestion de l'énergie, communication LoRaWAN, supervision MQTT et exploitation des données pour le suivi technique et la maintenance prédictive.
 
-*Page 3/10 — Session 2027*
 
----
 
 ### 2.2 Objectifs fonctionnels
 
@@ -119,9 +113,7 @@ Concevoir, réaliser, programmer et tester un système photovoltaïque intellige
 | F9 | Historisation & Traçabilité | Enregistrer les mesures, événements, défauts et interventions dans une base de données. |
 | F10 | Maintenance Prédictive (IA) | Exploiter l'historique pour détecter des anomalies et expérimenter des indicateurs de maintenance préventive assistée par IA. |
 
-*Page 4/10 — Session 2027*
 
----
 
 
 ## 3. Description de l'architecture envisagée.
@@ -157,9 +149,7 @@ TTN reçoit les messages des équipements LoRaWAN. L'intégration MQTT permet en
 - Comparaison : comparaison des performances et de la disponibilité entre plusieurs installations.
 - Maintenance : journal des défauts, interventions réalisées, alertes en attente et indicateurs de dérive.
 
-*Page 5/10 — Session 2027*
 
----
 
 ### 3.4 Stockage et exploitation par IA
 
@@ -198,9 +188,7 @@ Dans un second temps, un traitement d'analyse ou un modèle d'IA pourra exploite
 - Le choix de la batterie (par exemple LiFePO4 ou plomb) détermine le régulateur, les seuils de protection et les modalités de charge.
 - Le régulateur solaire doit être compatible avec la tension, le courant et la technologie de batterie retenus.
 
-*Page 6/10 — Session 2027*
 
----
 
 - Les circuits de mesure doivent adapter les tensions aux plages admissibles des convertisseurs analogique-numérique.
 - La consommation des moteurs, du Raspberry Pi, des ESP32 et des communications doit être estimée afin de vérifier le bilan énergétique.
@@ -242,9 +230,7 @@ Dans un second temps, un traitement d'analyse ou un modèle d'IA pourra exploite
 | Dashboard | Supervision | Par exemple Node-RED et Grafana ou application web équivalente. |
 | Analyse / IA | Détection et prévision | Règles de seuil dans un premier temps ; expérimentation IA si données suffisantes. |
 
-*Page 7/10 — Session 2027*
 
----
 
 ## 7. Organisation du travail et répartition des tâches
 
@@ -277,9 +263,7 @@ Chaque message doit comporter au minimum un identifiant de poteau et les mesures
 
 Les données détaillées peuvent être réparties sur plusieurs messages si nécessaire. Les informations peu variables (identité, coordonnées GPS) ne doivent pas nécessairement être retransmises à chaque mesure. Le décodeur TTN devra convertir les payloads en données exploitables par l'application.
 
-*Page 8/10 — Session 2027*
 
----
 
 ## 9. Délais et jalons prévisionnels
 
@@ -320,43 +304,3 @@ Le projet est ambitieux. Pour garantir un résultat démontrable dans le temps i
 Les points suivants devront être arrêtés au lancement : stratégie de suivi solaire (calcul astronomique ou capteurs de luminosité), nombre exact d'ESP32, type de moteurs et couple, dimensionnement mécanique au vent, choix de la batterie, architecture exacte de la passerelle LoRaWAN, fréquence des transmissions, technologie de base de données et périmètre réaliste de l'IA.
 
 La maintenance prédictive ne pourra être évaluée sérieusement qu'avec des données suffisantes. À défaut d'un historique réel, les étudiants pourront réaliser une démonstration de détection d'anomalies à partir de scénarios simulés, en précisant clairement cette limite.
-
-*Page 9/10 — Session 2027*
-
----
-
-## Avis de la commission
-
-- Le contexte du projet est bien défini.
-  ☐ OUI ☐ A reprendre
-- Le cahier des charges est suffisant :
-  ☐ OUI ☐ À reprendre
-- Les besoins du demandeur sont clairement exprimés :
-  ☐ OUI ☐ À reprendre
-- Les contraintes techniques et économiques sont précisées :
-  ☐ OUI ☐ NON :
-- Les ressources sont précisées :
-  ☐ OUI ☐ NON :
-- L'énoncé des tâches à réaliser par chaque candidat est suffisamment complet et précis, les délais sont précisés et cohérents :
-  ☐ OUI ☐ À reprendre
-- Le contrat de tâches de chaque candidat est cohérent, toutes les compétences sont évaluables :
-  ☐ OUI ☐ À reprendre
-
-**Le dossier technique présenté est :**
-- ☐ Validé
-- ☐ NON Validé
-- ☐ Validé avec remarques :
-
-**Date :**
-
-**Les membres de la commission :**
-
-| Nom | Prénom | Etablissement | Signature |
-| :--- | :--- | :--- | :--- |
-| | | | |
-| | | | |
-| | | | |
-
-**Le président de la commission**
-
-*Page 10/10 — Session 2027*
